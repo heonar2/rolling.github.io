@@ -1,0 +1,839 @@
+#wrap {
+    width: 100%;
+}
+
+header {
+    height: 90px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99;
+}
+
+#in_header {
+    width: 89.583vw;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#logo {
+    width: 10.885vw;
+    height: 65px;
+    display: flex;
+    align-items: center;
+}
+
+#logo img {
+    width: 100%;
+    height: 100%;
+}
+
+#header_menu {
+    width: 1080px;
+    height: 100%;
+    display: flex;
+}
+
+#menu {
+    width: 83%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 1.562vw;
+}
+
+#menu > li {
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 95px;
+    position: relative;
+}
+
+#menu a {
+    color: white;
+}
+
+.sub_menu {
+    width:100%;
+    height: 250px;
+    background-color: black;
+    font-size: 16px;
+    font-weight: 500;
+    display: none;
+    position: absolute;
+    top: 90px;
+    left: 0;
+}
+
+.sub_menu > li {
+    width: 110px;
+    height: 50px;
+    text-align: center;
+    line-height: 53px;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.sub_menu .wid {
+    width: 100%;
+}
+
+
+#right_menu {
+    width: 180px;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+#right_menu a {
+    color: white;
+}
+
+.login {
+    width: 74px;
+    height: 40px;
+    border: 1px solid white;
+    border-radius: 100px;
+    line-height: 44px;
+    margin-right: 10px;
+}
+
+.join {
+    width: 89px;
+    height: 40px;
+    border: 1px solid white;
+    border-radius: 100px;
+    line-height: 44px;
+}
+
+.ham {
+    display: none;
+}
+
+#mo_menu {
+    display: none;
+}
+
+/*섹션1*/
+
+#sec1 {
+    overflow: hidden;
+}
+
+#mask {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+#img_wrap {
+    width: 300vw;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.images {
+    width: 100vw;
+    height: 100vh;
+    float: left;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#img1 {
+    background-image: url(../images/slide_img1.png);
+}
+
+#img2 {
+    background-image: url(../images/slide_img2.png);
+}
+
+#img3 {
+    background-image: url(../images/slide_img3.png);
+}
+
+#text_wrap {
+    width: 840px;
+    height: 174px;
+    color: white;
+    position: absolute;
+    bottom: 120px;
+    left: 100px;
+    z-index: 9;
+    display: none;
+}
+
+#text_wrap h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 140%;
+}
+
+#text_wrap p {
+    line-height: 140%;
+}
+
+#text_wrap .show {
+    display: block;
+}
+
+#more_btn {
+    width: 100px;
+    height: 45px;
+    background-color: white;
+    border-radius: 15px;
+    text-align: center;
+    line-height: 47px;
+    margin-top: 20px;
+}
+
+#bar {
+    height: 4px;
+    position: absolute;
+    bottom: 44px;
+    left: 50%;
+    transform: translate(-50%, 0);
+}
+
+#bar > li {
+    width: 2.604vw;
+    height: 4px;
+    background-color: rgba(255, 255, 255, 0.6);
+    float: left;
+    cursor: pointer;
+}
+
+#bar li:nth-child(2) {
+    margin: 0 10px;
+}
+
+#bar .active {
+    background-color: white;
+}
+
+.arrow {
+    width: 12px;
+    height: 24px;
+    position: absolute;
+    bottom: 32px;
+    cursor: pointer;
+}
+
+#left_arrow {
+    background: url(../images/left_arrow.png) no-repeat center / cover;
+    left: 42.864vw;
+}
+
+#right_arrow {
+    background: url(../images/right_arrow.png) no-repeat center / cover;
+    right: 42.864vw;
+}
+
+/*섹션2*/
+
+
+
+.container {
+    width: 89.583vw;
+    margin: 0 auto;
+    padding: 120px 0 100px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.title h2{
+    font-size: 48px;
+    text-align: center;
+    margin: 0 auto;
+
+}
+
+.more {
+    float: right;
+    margin-top: 31px;
+    width: 84px;
+    position: relative;
+    left: -5px;
+
+}
+
+.more a {
+    line-height: 1.2;
+}
+
+.more img {
+    display: inline;
+    position: absolute;
+    top: 0;
+    right: -5px;
+}
+
+#poster_mask {
+    width: 100%;
+    height: 459px;
+    margin-top: 70px;
+    overflow: hidden;
+    position: relative;
+}
+
+#poster_wrap {
+    width: 2380px;
+    height: 459px;
+    
+}
+
+#poster_wrap .concert_info {
+    width: 280px;
+    height: 100%;
+    float: left;
+    margin-right: 20px;
+    
+}
+
+.poster {
+    width: 100%;
+    height: 380px;
+}
+
+.poster img{
+    width: 100%;
+    height: 380px;
+}
+
+.info {
+    width: 100%;
+    padding: 20px 0 5px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.info h3 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.info a {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.info p {
+    font-size: 16px;
+    margin-top: 7px;
+}
+
+.info > p > a {
+    color: #666666;
+} 
+
+.concert_info:last-child {
+    margin-right: 0;
+}
+
+.sec_arrow {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    overflow: hidden;
+    display: none;
+    cursor: pointer;
+    z-index: 9;
+}
+
+.sec_arrow img{
+    width: 100%;
+    height: 100%;
+}
+
+#left_1 {
+    left: 0;   
+}
+
+#right_1 {
+    right: 0;
+}
+
+#poster_mask:hover .sec_arrow {
+    display: block;
+    transition: 0.5s;
+}
+
+/*섹션3*/
+
+.con {
+    width: 81.25vw;
+    margin: 0 auto;
+    padding: 100px 0;
+    box-sizing: border-box;
+}
+
+#space_wrap {
+    width: 100%;
+    height: 200px;
+    margin-top: 73px;
+}
+
+#space_wrap a {
+    width: 19.24vw;
+    height: 100%;
+    float: left;
+    margin-right: 1.041vw;
+    border-radius: 15px;
+    border: 1px solid #a9a9a9;
+    box-sizing: border-box;
+}
+
+.space {
+    width: 19.24vw;
+    height: 100%;
+    
+    box-sizing: border-box;
+    
+    padding: 1.562vw 1.562vw;
+    position: relative;
+}
+
+#space_wrap .ren {
+    width: 20.315vw;
+}
+
+#re {
+    width: 20.315vw;
+}
+
+#space_wrap a:last-child {
+    margin-right: 0;
+}
+
+.info_wrap {
+    width: 92px;
+    position: relative;
+}
+
+.info_wrap > h3 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.info_wrap img {
+    display: inline;
+    position: absolute;
+    top: 0;
+    left: 86px;
+}
+
+.info_text{
+    position: absolute;
+    bottom: 1.562vw;
+}
+
+.info_text p:last-child {
+        margin-top: 5px;
+    }
+
+.symbol {
+    width: 5.208vw;
+    height: 5.208vw;
+    position: absolute;
+    right: 1.562vw;
+    bottom: 1.562vw;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.symbol img {
+    width: 100%;
+    height: 100%;
+}
+
+#space_wrap a:hover {
+    background-color: #302929;
+    color: white;
+    transition: 0.5s;
+}
+
+.mo_icon {
+    display: none;
+}
+
+/*섹션4*/
+
+#notice_wrap {
+    width: 100%;
+    height: 200px;
+    margin-top: 73px;
+}
+
+.swiper-slide.notice {
+    width: 19.531vw;
+    height: 100%;
+    border: 1px solid #a9a9a9;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding: 30px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-right: 1.041vw !important;
+}
+
+.swiper-slide.notice:last-child {
+    margin-right: 0;
+}
+
+.notice a {
+    width: 100%;
+    height: 100%;
+    color: inherit;
+}
+
+.notice_menu {
+    color: #666666;
+}
+
+.notice_name {
+    font-size: 20px;
+    margin-top: 14px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.notice_date {
+    font-size: 14px;
+    color: #666666;
+    margin-top: 72px;
+}
+
+/*섹션5*/
+
+#sec5 {
+    padding: 100px 0 66px;
+    box-sizing: border-box;
+    background-color: #302929;
+}
+
+#in_section {
+    width: 100%;
+    height: 100%;
+}
+
+.black {
+    color: white;
+}
+
+#contact_wrap {
+    width: 896px;
+    height: 580px;
+    margin: 43px auto 0;
+    position: relative;
+}
+
+.contact {
+    width: 430px;
+    height: 438px;
+    position: absolute;
+    top: 0;
+}
+
+.con_right {
+    right: 0;
+}
+
+.in_contact {
+    width: 430px;
+    height: 82px;
+    margin-top: 30px;
+}
+
+.semi_title {
+    font-size: 20px;
+    color: white;
+}
+
+#quest_sel {
+    width: 100%;
+    height: 44px;
+    margin-top: 10px;
+    border: none;
+    border-bottom: 1px solid #a9a9a9;
+    background-color: transparent;
+    color: #a9a9a9;
+    padding: 0 10px 0 9px;
+    box-sizing: border-box;
+    appearance: none;
+    background: url(../images/Polygon.png) no-repeat 95% 50%;
+    font-size: 16px;
+}
+
+.part {
+    width: 430px;
+    height: 44px;
+    border: none;
+    background-color: transparent;
+    color: white;
+    padding: 0 10px 0 9px;
+    border-bottom: 1px solid #a9a9a9;
+    box-sizing: border-box;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+input::placeholder {
+    color: #a9a9a9;
+}
+
+#in_set {
+    width: 100%;
+    height: 260px;
+    border: 1px solid #a9a9a9;
+    margin-top: 18px;
+    background-color: transparent;
+    color: white;
+    resize: none;
+}
+
+#check_box {
+    position: absolute;
+    bottom: 70px;
+    left: 0;
+    display: flex;
+    align-items: center;
+}
+
+#check {
+    width: 15px;
+    height: 15px;
+    margin-right: 10px;
+}
+
+.agree {
+    color: white;
+}
+
+.agree a {
+    color: #a9a9a9;
+    display: inline;
+    margin-left: 7px;
+}
+
+#submit_wrap {
+    width: 130px;
+    height: 50px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#submit_set {
+    width: 130px;
+    height: 50px;
+    background-color: transparent;
+    border: 1px solid #a9a9a9;
+    border-radius: 15px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    line-height: 1.2;
+}
+
+#submit_set:hover {
+    background-color: #F80101;
+    transition: 0.5s;
+    border: none;
+}
+
+/*푸터*/
+
+footer {
+    height: 300px;
+    background-color: #f3f3f3;
+}
+
+#in_footer {
+    width: 89.270vw;
+    height: 100%;
+    margin: 0 auto;
+}
+
+#top_foot {
+    width: 100%;
+    height: 40px;
+}
+
+#bottom_foot {
+    width: 100%;
+    height: 260px;
+    padding-top: 20px;
+    box-sizing: border-box;
+    display: flex;
+}
+
+.foot_menu {
+    height: 40px;
+    padding-top: 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+.foot_menu li {
+    font-size: 14px;
+    position: relative;
+    margin-right: 25px;
+}
+
+.foot_menu li::after {
+    content: '';
+    width: 1px;
+    height: 16px;
+    position: absolute;
+    right: -13px;
+    bottom: 0;
+    background-color: #c6c6c6;
+}
+
+.foot_menu li:last-child::after {
+    display: none;
+}
+
+.foot_menu a {
+    color: #666666;
+}
+
+#left_foot {
+    width: 63.437vw;
+    height: 205px;
+    border-right: 1px solid #9c9c9c;
+}
+
+#right_foot {
+    width: 25.781vw;
+    height: 205px;
+}
+
+#logo_sns {
+    width: 100%;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#foot_logo {
+    width: 180px;
+    height: 100%;
+}
+
+#foot_logo img {
+    width: 100%;
+    height: 100%;
+}
+
+#sns_icon {
+    width: 270px;
+    height: 30px;
+    margin-right: 4.531vw;
+}
+
+.sns {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    float: left;
+}
+
+.sns:last-child {
+    margin-right: 0;
+}
+
+
+#foot_text {
+    height: 127px;
+    margin-top: 25px;
+}
+
+#foot_text p {
+    font-size: 14px;
+    color: #666666;
+    margin-top: 4px;
+}
+
+#foot_text p:first-child {
+    margin-top: 0;
+}
+
+#foot_text p:nth-child(4) {
+    color: #b4b4b4;
+}
+
+#foot_text p:last-child {
+    margin-top: 15px;
+    color: #b4b4b4;
+}
+
+#cs_part {
+    width: 21.25vw;
+    height: 205px;
+    margin-left: 4.531vw;
+}
+
+#cs_part p {
+    color: #666666;
+    font-size: 14px;
+}
+
+#cs_part .cs {
+    font-weight: 700;
+    font-size: 16px;
+}
+
+#cs_part .number {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+#cs_part .cs_info {
+    margin-top: 10px;
+}
+
+#online {
+    width: 77px;
+    display: flex;
+    font-size: 14px;
+    align-items: center;
+    margin-top: 15px;
+}
+
+#online img {
+    width: 4px;
+    height: 11px;
+    display: inline;
+    margin-left: 5px;
+}
+
+#online a {
+    color: #666666;
+}
+
+
+

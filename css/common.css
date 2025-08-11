@@ -1,0 +1,12 @@
+
+
+html, body {
+    font-family: 'GmarketSans', sans-serif;
+    font-size: 16px;
+}
+
+header, section, footer {
+    width: 100%;
+    float: left;
+    position: relative;
+}

@@ -1,0 +1,358 @@
+@media all and (max-width: 768px) {
+
+    header {
+        height: 50px;
+    }
+
+    #logo {
+        width: 140px;
+        height: 40px;
+    }
+
+    #header_menu {
+        width: 110px;
+    }
+
+    #right_menu {
+        width: 110px;
+    }
+    
+
+    #login_menu::after {
+        bottom: -30px;
+    }
+
+    .login {
+        width: 57px;
+        height: 24px;
+        font-size: 14px;
+        line-height: 27px;
+    }
+
+    .ham {
+        width: 30px;
+        height: 24px;
+    }
+
+    .line {
+        width: 30px;
+    }
+
+    #mo_menu {
+        padding: 40px;
+    }
+
+    #left {
+        width: 135px;
+    }
+
+    .log {
+        font-size: 14px;
+        height: 35px;
+        line-height: 35px;
+    }
+    
+    .ham {
+        width: 30px;
+        height: 24px;
+    }
+    #mo_login {
+        width: 57px;
+    }
+
+    #mo_join {
+        width: 67px;
+    }
+
+    #close {
+        width: 30px;
+        height: 30px;
+    }
+
+    #mo_menu > li {
+        height: auto;
+        font-size: 18px;
+        line-height: 70px;
+        font-size: 20px;
+    }
+
+    .mo_sub_menu {
+        height: 300px;
+        font-size: 16px;
+        line-height: 60px;
+    }
+
+    .mo_sub_menu > li {
+        height: 60px;
+    }
+
+    .he {
+        height: 420px;
+    }
+
+    .he2 {
+        height: 120px;
+    }
+
+    .he3 {
+        height: 180px;
+    }
+
+    .he4 {
+        height: 240px;
+    }
+
+    .fir {
+        margin-top: 55px;
+    }
+
+    /*섹션1*/
+
+    #bar > li {
+        width: 30px;
+    }
+
+    #text_wrap {
+        left: 34px;
+        bottom: 28px;
+    }
+
+    #text_wrap h2 {
+        font-size: 28px;
+    }
+
+    #moer_btn {
+        width: 94px;
+        height: 38px;
+        margin-top: 16px;
+    }
+
+    /*섹션2*/
+
+    .container {
+        height: 521px;
+    }
+
+    #poster_mask {
+        height: 314px;
+        padding-left: 20px;
+    }
+
+    #poster_wrap {
+        width: 100%;
+        height: 314px;
+    }
+
+    #poster_wrap .concert_info {
+        width: 178px;
+        margin-right: 16px;
+    }
+
+    .poster {
+        height: 252px;
+    }
+
+    .poster img {
+        height: 252px;
+    }
+
+    .info {
+        padding: 10px 0 5px;
+    }
+
+    .more {
+        bottom: 10px;
+    }
+
+    /*섹션3*/
+
+    .con {
+        padding: 60px 0 20px;
+    }
+
+    #space_wrap {
+        height: 330px;
+    }
+
+    .info_text {
+        display: none;
+    }
+
+    .symbol {
+        width: 40px;
+        height: 40px;
+        bottom: 20px;
+        right: 16px;
+    }
+
+    .space {
+        padding: 20px 16px;
+    }
+
+    /*섹션4*/
+
+    #sec_con {
+        height: 356px;
+        margin-bottom: 40px;
+    }
+
+    #notice_wrap {
+        width: 100%;
+        height: 162px;
+    }
+
+    .swiper-slide.notice {
+        width: 221px;
+        height: 162px;
+        padding: 30px 20px;
+    }
+
+    .notice_menu {
+        font-size: 14px;
+    }
+
+    .notice_name {
+        font-size: 18px;
+        margin-top: 13px;
+    }
+
+    .notice_date {
+        font-size: 14px;
+        margin-top: 38px;
+    }
+
+    /*섹션5*/
+
+    #sec5 {
+        padding: 60px 0;
+    }
+
+    #contact_wrap {
+        width: 100%;
+        height: 900px;
+    }
+
+    .contact {
+        width: 100%;
+    }
+
+    .in_contact {
+        width: 100%;
+    }
+
+    .part {
+        width: 100%;
+    }
+
+    #in_set {
+        height: 200px;
+    }
+
+    #check_box {
+        bottom: 80px;
+        align-items: baseline;
+    }
+
+    .agree a {
+        display: block;
+        margin-left: 0;
+        margin-top: 7px;
+    }
+
+    #submit_wrap {
+        width: 100px;
+        height: 40px;
+        bottom: 0;
+    }
+
+    #submit_set {
+        width: 100px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    /*푸터*/
+    footer {
+        height: 680px;
+    }
+
+    .foot_menu {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .foot_menu > li {
+        margin-top: 5px;
+        font-size: 12px;
+    }
+
+    #foot_text span {
+        display: block;
+        margin-top: 7px;
+    }
+
+    #foot_text .add {
+        margin-left: 73px;
+    }
+
+    #right_foot {
+        top: 89px;
+        height: 148px;
+    }
+
+    #cs_part {
+        height: 148px;
+    }
+
+    #cs_part p{
+        font-size: 12px;
+    }
+
+    #cs_part .number {
+        font-size: 14px;
+    }
+
+    #online {
+        font-size: 12px;
+        margin-bottom: 20px;
+    }
+
+    #online img {
+        margin-bottom: 2px;
+    }
+
+    #left_foot {
+        bottom: 7px;
+        height: 363px;
+    }
+
+    #foot_text {
+        height: auto;
+        margin-top: 20px;
+    }
+
+    #foot_text p {
+        font-size: 12px;
+        margin-top: 7px;
+    }
+
+    #foot_text .copy {
+        margin-top: 17px;
+    }
+
+    #foot_text p:last-child {
+        margin-top: 10px;
+    }
+
+    #foot_text .copy span {
+        margin-top: 0;
+    }
+
+    #sns_icon {
+        bottom: 20px;
+    }
+
+    #foot_logo {
+        margin-top: 19px;
+    }
+}

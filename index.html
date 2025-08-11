@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>롤링홀</title>
+        <link rel="stylesheet" href="css/reset.css">
+        <link rel="stylesheet" href="css/common.css">
+        <link rel="stylesheet" href="css/main.css">
+        <link rel="stylesheet" href="css/tab.css">
+        <link rel="stylesheet" href="css/mo.css">
+        <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/ungveloper/web-fonts/GmarketSans/font-face.css" />
+        <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/ungveloper/web-fonts/GmarketSans/font-family.css" />
+        <script src="js/jquery.js"></script>
+        <script src="js/script.js"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    </head>
+    <body>
+        <div id="wrap">
+            <header>
+                <div id="in_header">
+                    <h1 id="logo">
+                        <a href="#"><img src="images/re_logo2.png" alt="롤링홀 로고이미지"></a>
+                    </h1>
+
+                    <div id="header_menu">
+                        <ul id="menu">
+                            <li style="width: 110px;">
+                                <a href="#">회사소개</a>
+                                <ul class="sub_menu">
+                                    <li><a href="#">대표인사말</a></li>
+                                    <li><a href="#">회사연혁</a></li>
+                                    <li><a href="#">조직도</a></li>
+                                    <li><a href="#">오시는길</a></li>
+                                    <li><a href="#">제휴사</a></li>
+                                </ul>
+                            </li>
+                            <li style="width: 110px;"><a href="#">시설소개</a>
+                                <ul class="sub_menu" style="height: 350px;">
+                                    <li><a href="#">시설안내</a></li>
+                                    <li><a href="#">무대도면</a></li>
+                                    <li><a href="#">음향회로도</a></li>
+                                    <li><a href="#">음향장비</a></li>
+                                    <li><a href="#">조명회로도</a></li>
+                                    <li><a href="#">조명장비</a></li>
+                                    <li><a href="#">영상장비</a></li>
+                                </ul>
+                            </li>
+                            <li style="width: 110px;"><a href="#">공연안내</a>
+                                <ul class="sub_menu" style="height: 100px;">
+                                    <li><a href="#">예정공연</a></li>
+                                    <li><a href="#">지난공연</a></li>
+                                </ul>
+                            </li>
+                            <li style="width: 110px;"><a href="#">대관안내</a>
+                                <ul class="sub_menu" style="height: 150px;">
+                                    <li><a href="#">대관신청</a></li>
+                                    <li><a href="#">대관안내</a></li>
+                                    <li><a href="#">대관문의</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">공지사항/자료실</a>
+                                <ul class="sub_menu" style="height: 200px;">
+                                    <li class="wid"><a href="#">공지사항</a></li>
+                                    <li class="wid"><a href="#">자료실</a></li>
+                                    <li class="wid"><a href="#">제휴문의</a></li>
+                                    <li class="wid"><a href="#">FAQ</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="#">사운드플래닛페스티벌</a>
+            
+                            </li>
+                        </ul>
+
+                        <div id="right_menu">
+                            <div class="login"><a href="#">로그인</a></div>
+                            <div class="join"><a href="#">회원가입</a></div>
+                            <button class="ham">
+                                <div class="line" id="top"></div>
+                                <div class="line" id="middle"></div>
+                                <div class="line" id="bottom"></div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <ul id="mo_menu">
+                <div id="login_menu">
+                    <div id="left">
+                        <div class="log" id="mo_login">로그인</div>
+                        <div class="log" id="mo_join">회원가입</div>
+                    </div>
+                    
+                    <div id="close"></div>
+                </div>
+                
+                <li class="fir"><a href="#">회사소개</a>
+                    <ul class="mo_sub_menu">
+                        <li><a href="#">대표인사말</a></li>
+                        <li><a href="#">회사연혁</a></li>
+                        <li><a href="#">조직도</a></li>
+                        <li><a href="#">오시는길</a></li>
+                        <li><a href="#">제휴사</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">시설소개</a>
+                    <ul class="mo_sub_menu he">
+                        <li><a href="#">시설안내</a></li>
+                        <li><a href="#">무대도면</a></li>
+                        <li><a href="#">음향회로도</a></li>
+                        <li><a href="#">음향장비</a></li>
+                        <li><a href="#">조명회로도</a></li>
+                        <li><a href="#">조명장비</a></li>
+                        <li><a href="#">영상장비</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">공연안내</a>
+                    <ul class="mo_sub_menu he2">
+                        <li><a href="#">예정공연</a></li>
+                        <li><a href="#">지난공연</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">대관안내</a>
+                    <ul class="mo_sub_menu he3">
+                        <li><a href="#">대관신청</a></li>
+                        <li><a href="#">대관안내</a></li>
+                        <li><a href="#">대관문의</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">공지사항/자료실</a>
+                    <ul class="mo_sub_menu he4">
+                        <li class="wid"><a href="#">공지사항</a></li>
+                        <li class="wid"><a href="#">자료실</a></li>
+                        <li class="wid"><a href="#">제휴문의</a></li>
+                        <li class="wid"><a href="#">FAQ</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">사운드플래닛패스티벌</a></li>
+            </ul>
+
+            
+
+            <section id="sec1">
+                <div id="mask">
+                    <div id="img_wrap">
+                        <div class="images" id="img1"></div>
+                        <div class="images" id="img2"></div>
+                        <div class="images" id="img3"></div>
+                    </div>
+
+                    <div id="text_wrap">
+                        <h2>콘서트홀 - 롤링홀</h2>
+                        <p>롤링홀은 1995년에 설립된 공연장으로, 2025년 현재 30주년을 맞이했습니다.</p>
+                        <p>한국 록·인디 음악의 상징적 공간이자 음악 팬들의 추억이 담긴 장소입니다.</p>
+                        <div id="more_btn"><a href="#">더보기</a></div>
+                    </div>
+
+                    <ul id="bar">
+                        <li class="active"></li>
+                        <li></li>
+                        <li></li>
+                    </ul>
+
+                    <div class="arrow" id="left_arrow"></div>
+                    <div class="arrow" id="right_arrow"></div>
+                </div>
+            </section>
+
+            <section id="sec2">
+                <div class="container">
+                    <div class="title">
+                        <h2>공연안내</h2>
+                    </div>
+
+                    <div class="more">
+                        <a href="#">자세히보기
+                            <img src="images/Vector.png" alt="자세히보기화살표">
+                        </a>
+                    </div>
+
+                    <div class="swiper" id="poster_mask">
+                        <div class="swiper-wrapper" id="poster_wrap">
+                            <div class="swiper-slide concert_info">
+                                <div class="poster">
+                                    <a href="#"><img src="images/poster8.jpg" alt="데이네버체인지 단독콘서트"></a>
+                                </div>
+                                <div class="info">
+                                    <h3><a href="#">데이네버체인지 단독콘서트 : UNCHAN</a></h3>
+                                    <p><a href="#">2025년 08월 07일</a></p>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide concert_info">
+                                <div class="poster">
+                                    <a href="#"><img src="images/poster7.jpg" alt="2025 CMYK : 아사달 & 투모로우"></a>
+                                </div>
+                                <div class="info">
+                                    <h3><a href="#">2025 CMYK : 아사달 & 투모로우</a></h3>
+                                    <p><a href="#">2025년 08월 08일</a></p>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide concert_info">
+                                <div class="poster">
+                                    <a href="#"><img src="images/poster6.jpg" alt="기쿠하시 단독콘서트 : 섬광 퍼레이드"></a>
+                                </div>
+                                <div class="info">
+                                    <h3><a href="#">기쿠하시 단독콘서트 : 섬광 퍼레이드</a></h3>
+                                    <p><a href="#">2025년 08월 14일</a></p>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide concert_info">
+                                <div class="poster">
+                                    <a href="#"><img src="images/poster5.jpg" alt="0815 FRIDAY Ahn Dayoung & Mar"></a>
+                                </div>
+                                <div class="info">
+                                    <h3><a href="#">0815 FRIDAY Ahn Dayoung & Mar</a></h3>
+                                    <p><a href="#">2025년 08월 15일</a></p>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide concert_info">
+                                <div class="poster">
+                                    <a href="#"><img src="images/poster4.jpg" alt="천진우 단독콘서트 : 오싹 오싹 공포의 인간쓰레기"></a>
+                                </div>
+                                <div class="info">
+                                    <h3><a href="#">천진우 단독콘서트 : 오싹 오싹 공포의 인간쓰레기</a></h3>
+                                    <p><a href="#">2025년 08월 17일</a></p>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide concert_info">
+                                <div class="poster">
+                                    <a href="#"><img src="images/poster2.jpg" alt="YB x Jelusick - Odyssey : Seoul"></a>
+                                </div>
+                                <div class="info">
+                                    <h3><a href="#">YB x Jelusick - Odyssey : Seoul</a></h3>
+                                    <p><a href="#">2025년 08월 19일</a></p>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide concert_info">
+                                <div class="poster">
+                                    <a href="#"><img src="images/poster1.jpg" alt="TURN ON : the first summer"></a>
+                                </div>
+                                <div class="info">
+                                    <h3><a href="#">TURN ON : the first summer</a></h3>
+                                    <p><a href="#">2025년 08월 24일</a></p>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide concert_info">
+                                <div class="poster">
+                                    <a href="#"><img src="images/poster9.jpg" alt="사운드 플래닛 페스티벌 2025"></a>
+                                </div>
+                                <div class="info">
+                                    <h3><a href="#">사운드 플래닛 페스티벌 2025</a></h3>
+                                    <p><a href="#">2025년 09월 13일</a></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="sec_arrow" id="left_1">
+                            <img src="images/left.png" alt="왼쪽화살표">
+                        </div>
+                        <div class="sec_arrow" id="right_1">
+                            <img src="images/right.png" alt="오른쪽화살표">
+                        </div>    
+                    </div>
+                </div>
+            </section>
+
+            <section id="sec3">
+                <div class="con">
+                    <div class="title">
+                        <h2>시설 및 대관안내</h2>
+                    </div>
+
+                    <div id="space_wrap">
+                        <a href="#" class="ren">
+                            <div class="space" id="re">
+                                    <div class="info_wrap">
+                                        <h3>대관안내
+                                            <img src="images/Vector2.png" alt="화살표">
+                                        </h3>
+                                    </div>
+
+                                    <div class="info_text">
+                                        <p>공연장 대관신청 및</p>
+                                        <p>대관료 정보</p>
+                                    </div>
+
+                                    <div class="symbol" id="sym1">
+                                        <img src="images/account_balance.png" alt="대관안내아이콘" class="pc_icon">
+                                        <img src="images/account_balance_white.png" alt="대관안내아이콘" class="mo_icon">
+                                    </div>
+                            </div>
+                        </a>
+
+                        <a href="#">
+                            <div class="space" id="re2">
+                                <div class="info_wrap">
+                                    <h3>
+                                        시설안내
+                                        <img src="images/Vector2.png" alt="화살표">
+                                        
+                                    </h3>
+                                </div>
+
+                                <div class="symbol" id="sym2">
+                                    <img src="images/apartment.png" alt="시설안내아이콘">
+                                </div>
+                            </div>
+                        </a>
+
+                        <a href="#">
+                            <div class="space" id="re3">
+                                <div class="info_wrap">
+                                    <h3>
+                                        오시는길
+                                        <img src="images/Vector2.png" alt="화살표">   
+                                        
+                                    </h3>
+                                </div>
+
+                                <div class="symbol rental" id="sym3">
+                                    <img src="images/distance.png" alt="오시는길아이콘">
+                                </div>
+                            </div>
+                        </a>
+
+                        <a href="#">
+                            <div class="space" id="re4">
+                                <div class="info_wrap">
+                                    <h3>
+                                        주차안내
+                                        <img src="images/Vector2.png" alt="화살표"> 
+                                        
+                                    </h3>
+                                </div>
+
+                                <div class="symbol rental" id="sym4">
+                                    <img src="images/local_parking.png" alt="주차안내아이콘">
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sec4">
+                <div class="con" id="sec_con">
+                    <div class="title">
+                        <h2>NOTICE</h2>
+                    </div>
+
+                    <div class="more">
+                        <a href="#" >자세히보기
+                            <img src="images/Vector.png" alt="자세히보기화살표">
+                        </a>
+                    </div>
+
+                    <div id="notice_wrap" class="swiper">
+
+                        <div class="swiper-wrapper" id="con_wrap">
+                            <div class="swiper-slide notice">
+                                <a href="#">
+                                    <p class="notice_menu">자료실</p>
+                                    <h3 class="notice_name">테크라이더 양식</h3>
+                                    <p class="notice_date">2025-01-22</p>
+                                </a>
+                            </div>
+
+                            <div class="swiper-slide notice">
+                                <a href="#">
+                                    <p class="notice_menu">공지</p>
+                                    <h3 class="notice_name">2025년도 롤링홀 수시대관 공고</h3>
+                                    <p class="notice_date">2024-12-17</p>
+                                </a>
+                            </div>
+
+                            <div class="swiper-slide notice">
+                                <a href="#">
+                                    <p class="notice_menu">자료실</p>
+                                    <h3 class="notice_name">스텝박스 사이즈</h3>
+                                    <p class="notice_date">2024-07-07</p>
+                                </a>
+                            </div>
+
+                            <div class="swiper-slide notice">
+                                <a href="#">
+                                    <p class="notice_menu">자료실</p>
+                                    <h3 class="notice_name">조명 X300 매뉴얼</h3>
+                                    <p class="notice_date">2024-05-03</p>
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sec5">
+                <div id="in_section">
+                    <div class="title black">
+                        <h2>CONTACT</h2>
+                    </div>
+
+                    <div id="contact_wrap">
+                        <div class="contact">
+                            <div class="in_contact">
+                                <div class="semi_title">분류</div>
+                                <select name="quest" id="quest_sel">
+                                    <option value="rental_cs">대관문의</option>
+                                    <option value="rental_cs">공연문의</option>
+                                    <option value="rental_cs">제휴문의</option>
+                                </select>
+                            </div>
+
+                            <div class="in_contact">
+                                <label for="name_set" class="semi_title">이름</label>
+                                <input type="text" id="name_set" class="part" placeholder="이름을 입력해주세요">
+                            </div>
+
+                            <div class="in_contact">
+                                <label for="number_set" class="semi_title">연락처</label>
+                                <input type="tel" id="number_set" class="part" placeholder="연락처를 입력해주세요 ex) 01012345678">
+                            </div>
+
+                            <div class="in_contact">
+                                <label for="email_set" class="semi_title">이메일</label>
+                                <input type="email" id="email_set" class="part" placeholder="이메일을 입력해주세요">
+                            </div>
+
+                            
+                        </div>
+
+                        <div class="contact con_right">
+                            <div class="in_contact">
+                                <label for="title_set" class="semi_title">제목</label>
+                                <input type="text" id="title_set" class="part" placeholder="제목을 입력해주세요">
+                            </div>
+
+                            <div class="in_contact">
+                                <label for="in_set" class="semi_title">내용</label>
+                                <textarea name="intext" id="in_set" cols=""></textarea>
+                            </div>
+                        </div>
+
+                        <div id="check_box">
+                            <input type="checkbox" id="check">
+                            <label for="check" class="agree">개인정보 수집 및 이용목적 동의 <a href="#">[자세히보기]</a></label>
+                        </div>
+                        
+                        <div id="submit_wrap">
+                            <input type="submit" id="submit_set" value="제출하기">
+                        </div>
+                    </div>
+
+                    
+                </div>
+            </section>
+
+            <footer>
+                <div id="in_footer">
+                    <div id="top_foot">
+                        <ul class="foot_menu">
+                            <li><a href="#">HOME</a></li>
+                            <li><a href="#">PROVACY POLICY</a></li>
+                            <li><a href="#">Email Collecting Prohibition</a></li>
+                        </ul>
+                    </div>
+                    <div id="bottom_foot">
+                        <div id="left_foot">
+                            <div id="logo_sns">
+                                <div id="foot_logo"><a href="#"><img src="images/logo_on.png" alt="푸터로고"></a></div>
+                                <div id="sns_icon">
+                                    <div class="sns"><a href="#"><img src="images/sns_icon_fbk.png" alt="페이스북아이콘"></a></div>
+                                    <div class="sns"><a href="#"><img src="images/sns_icon_ins.png" alt="인스타그램아이콘"></a></div>
+                                    <div class="sns"><a href="#"><img src="images/sns_icon_shc.png" alt="아이콘"></a></div>
+                                    <div class="sns"><a href="#"><img src="images/sns_icon_twi.png" alt="트위터아이콘"></a></div>
+                                    <div class="sns"><a href="#"><img src="images/sns_icon_ut.png" alt="유튜브아이콘"></a></div>
+                                    <div class="sns"><a href="#"><img src="images/sns_naver.png" alt="네이버아이콘"></a></div>
+                                    <div class="sns"><a href="#"><img src="images/sns_v.png" alt="브이아이콘"></a></div>
+                                </div>
+                            </div>
+
+                            <div id="foot_text">
+                                <p>CEO : 김천성</p>
+                                <p>TEL : 02) 325-6071 , FAX : 02) 325-6076, <span>EMAIL : rollinghall@hanmail.net</span></p>
+                                <p>ADDRESS : [04048] 서울특별시 마포구 어울마당로 <span class="add">35  지하1층,2층</span></p>
+                                <p class="copy">COPYRIGHT (c) ROLLINGHALL, <span>ALL RIGHTS RESERVED.</span></p>
+                                <p>본 사이트에 사용 된 모든 이미지와 내용의 무단도용을 금지 합니다. design by ROLLINGHALL</p>
+                            </div>
+                        </div>
+                        <div id="right_foot">
+                            <div id="cs_part">
+                                <p class="cs">C/S Center</p>
+                                <p class="number">T. 02- 325-6071 / F. 02-325-6076</p>
+                                <p>- 월 ~ 일 : AM 09 : 00 ~ PM 11 : 00</p>
+                                <p class="cs_info">- email : rollinghall@hanmail.net</p>
+                                <p class="cs_info">- 업무 시간 외에는 게시판으로 문의 바랍니다.</p>
+
+                                <div id="online">
+                                    <a href="#">온라인문의</a>
+                                    <img src="images/on.png" alt="온라인문의">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>

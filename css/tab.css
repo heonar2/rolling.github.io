@@ -1,0 +1,456 @@
+@media all and (max-width: 1279px) {
+    
+    header {
+        height: 60px;
+    }
+
+    #in_header {
+        width: 90%;
+        height: 100%;
+    }
+
+    #logo {
+        width: 150px;
+        height: 100%;
+    }
+
+    #header_menu {
+        width: 140px;
+        height: 100%;
+    }
+
+    #menu {
+        display: none;
+    }
+
+    .sub_menu {
+        display: none;
+    }
+
+    #right_menu {
+        width: 130px;
+    }
+
+    .login {
+        width: 74px;
+        height: 30px;
+        line-height: 33px;
+    }
+
+    .join {
+        display: none;
+    }
+
+    .ham {
+        display: block;
+        width: 33px;
+        height: 26px;
+        background-color: transparent;
+        border: none;
+        user-select: none;
+        cursor: pointer;
+        position: relative;
+    }
+
+    .line {
+        width: 33px;
+        height: 3px;
+        background-color: white;
+        position: absolute;
+        left: 0;
+    }
+
+    #top {
+        top: 0;
+    }
+
+    #middle {
+        top: 50%;
+        transform: translate(0, -50%);
+    }
+
+    #bottom {
+        bottom: 0;
+    }
+
+    #mo_menu {
+        width: 100vw;
+        height: 100vh;
+        background-color: white;
+        position: relative;
+        top: 0;
+        right: 0;
+        z-index: 999;
+        padding: 60px;
+        box-sizing: border-box;
+        overflow-y: auto;
+    }
+
+    
+
+    #login_menu {
+        width: 100%;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+    }
+
+    #login_menu::after {
+        content: '';
+        width: 100%;
+        height: 1px;
+        background-color: #111111;
+        position: absolute;
+        bottom: -50px;
+        left: 0;
+    }
+
+    #left {
+        width: 180px;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+   .log {
+        height: 50px;
+        border: 1px solid #666666;
+        border-radius: 100px;
+        line-height: 50px;
+        text-align: center;
+    }
+
+    #mo_login {
+        width: 74px;
+    }
+
+    #mo_join {
+        width: 89px;
+    }
+
+    #close {
+        width: 40px;
+        height: 40px;
+        background: url(../images/close.png) no-repeat center / cover;
+        float: right;
+        cursor: pointer;
+    }
+
+    #mo_menu > li {
+        width: 300px;
+        height: auto;
+        font-size: 23px;
+        font-weight: 700;
+        line-height: 100px;
+    }
+
+    .mo_sub_menu {
+        width: 100%;
+        height: 350px;
+        font-size: 18px;
+        font-weight: 500;
+        display: none;
+        line-height: 60px;
+    }
+
+    .mo_sub_menu > li {
+        width: 100%;
+        height: 70px;
+    }
+
+    .he {
+        height: 490px;
+    }
+
+    .he2 {
+        height: 140px;
+    }
+
+    .he3 {
+        height: 210px;
+    }
+
+    .he4 {
+        height: 280px;
+    }
+
+    .fir {
+        margin-top: 80px;
+    }
+
+    /*섹션1*/
+
+   
+
+    #bar > li {
+        width: 57.333px;
+    }
+
+    .arrow {
+        display: none;
+    }
+
+    #text_wrap {
+        left: 70px;
+        bottom: 50px;
+    }
+
+    #text_wrap p {
+        display: none;
+    }
+
+    /*섹션2*/
+
+    .container {
+        width: 100%;
+        height: 580px;
+        padding: 60px 0 20px;
+    }
+
+    .title h2 {
+        font-size: 32px;
+    }
+
+    .more {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 40px;
+    }
+
+    #poster_mask {
+        width: 100%;
+        overflow: hidden;
+        height: 359px;
+        margin-top: 30px;
+        padding-left: 4.609vw;
+        box-sizing: border-box;
+    }
+
+    #poster_wrap {
+        height: 359px;
+    }
+
+    #poster_wrap .concert_info {
+        width: 200px;
+    }
+
+    .poster {
+        height: 280px;
+    }
+
+    .poster img {
+        height: 280px;
+    }
+
+    .info {
+        padding: 17px 0 5px;
+    }
+
+    .info > p {
+        font-size: 14px;
+    }
+
+    #poster_mask:hover .sec_arrow {
+        display: none;
+    }
+
+    /*섹션3*/
+    
+    .con {
+        width: 90%;
+        padding: 60px 0 40px;
+        position: relative;
+    }
+
+    #space_wrap {
+        width: 100%;
+        height: 430px;
+        margin-top: 30px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    #space_wrap a {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    #space_wrap .ren {
+        width: 100%;
+        color: white;
+    }
+
+    #re {
+        width: 100%;
+    }
+
+    .space {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .ren {
+        background-color: #302929;
+    }
+
+    .info_text {
+        bottom: 30px;
+    }
+
+    
+
+    .pc_icon {
+        display: none;
+    }
+
+    .mo_icon {
+        display: block;
+    }
+
+    .symbol {
+        width: 80px;
+        height: 80px;
+        bottom: 30px;
+        right: 30px;
+    }
+
+    .symbol img {
+        width: 100%;
+        height: 100%;
+    }
+
+    /*섹션4*/
+
+    #sec_con {
+        width: 100%;
+        height: 430px;
+        overflow: hidden;
+
+
+    }
+
+    #notice_wrap {
+        width: 100%;
+        height: 200px;
+        margin-top: 30px;
+        padding-left: 4.609vw;
+        box-sizing: border-box;
+    }
+
+    .swiper-slide.notice {
+        width: 360px;
+        height: 100%;
+    }
+
+    /*섹션5*/
+
+    #sec5 {
+        padding: 60px 0 40px;
+    }
+
+    #in_section {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    #contact_wrap {
+        width: 430px;
+        height: 977px;
+        margin: 50px auto 0;
+    }
+
+    .contact {
+        position: static;
+        height: auto;
+    }
+
+    .in_contact {
+        margin-top: 20px;
+    }
+
+    .semi_title {
+        font-size: 18px;
+    }
+
+    #quest_sel {
+        font-size: 14px;
+    }
+
+    .part {
+        font-size: 14px;
+    }
+
+    #check_box {
+        bottom: 128px;
+    }
+
+    #check {
+        width: 14px;
+        height: 14px;
+    }
+
+    #submit_wrap {
+        bottom: 40px;
+    }
+
+    /*푸터*/
+
+    footer {
+        height: 629px;
+    }
+
+    #in_footer {
+        width: 90%;
+        height: 100%;
+        position: relative;
+    }
+
+    #left_foot {
+        width: 100%;
+        position: absolute;
+        bottom: 126px;
+        left: 0;
+        border-top: 1px solid #9c9c9c;
+        border-right: none;
+    }
+
+    #right_foot {
+        width: 100%;
+        position: absolute;
+        top: 70px;
+        left: 0;
+    }
+
+    #foot_logo {
+        width: 140px;
+        height: 35px;
+        margin-top: 30px;
+    }
+    
+    #sns_icon {
+        position: absolute;
+        bottom: -75px;
+        left: 0;
+        margin-right: 0;
+    }
+
+    #cs_part {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    #foot_text {
+        margin-top: 40px;
+    }
+
+    #foot_text p {
+        margin-top: 7px;
+    }
+
+
+}
